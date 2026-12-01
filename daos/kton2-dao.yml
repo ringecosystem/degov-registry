@@ -47,3 +47,13 @@ contracts:
 
 treasuryAssets:
 
+safes:
+  - name: KtonDAO Treasury Manager
+    chainId: 46
+    link: https://dsafe.darwinia.network/home?safe=darwinia:0x9497c0474c0Bba76942AD553DA91F4e52df45E8f
+  - name: KtonDAO Treasury Manager
+    chainId: 8453
+    link: https://app.safe.global/home?safe=base:0x86394271Bb8C604b1F4E692624C45e751Cc7577B
+  - name: KtonDAO Treasury Manager
+    chainId: 1
+    link: https://app.safe.global/home?safe=eth:0x86394271Bb8C604b1F4E692624C45e751Cc7577B
